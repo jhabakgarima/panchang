@@ -13,7 +13,7 @@ function showGuru(i){
  el.showModal()
 }
 function welcome(){
- return '<section class=welcome><div><h2>Jai Jinendra Garima</h2><div class=shortcuts>'+btn(tr('Pachkhan','पच्चक्खाण'),'view(4)','outline')+btn(tr('Daily Niyamawali','दैनिक नियमावली'),'view(5)','solid')+'</div></div><div class=portraits>'+gurus.map((src,i)=>btn('<img alt="गुरु '+(i+1)+'" src="'+src+'">','showGuru('+i+')')).join('')+'</div></section>'
+ return '<section class=welcome><div><h2>Jai Jinendra</h2><div class=shortcuts>'+btn(tr('Pachkhan','पच्चक्खाण'),'view(4)','outline')+btn(tr('Daily Niyamawali','दैनिक नियमावली'),'view(5)','solid')+'</div></div><div class=portraits>'+gurus.map((src,i)=>btn('<img alt="गुरु '+(i+1)+'" src="'+src+'">','showGuru('+i+')')).join('')+'</div></section>'
 }
 function switchTheme(){
  let dark=document.body.classList.toggle('dark');save('theme',dark);themeTitle()
@@ -47,7 +47,7 @@ function update(id,value){
 }
 function progress(){
  let n=Object.keys(records).filter(k=>!k.endsWith('v')).length
- $('#status').textContent=dirty?'सेव नहीं हुआ · ब्राउज़र स्टोरेज जाँचें':n+' / 32 दर्ज · '+(n?'इस ब्राउज़र में सहेजा गया':'इस ब्राउज़र में स्वतः सेव होगा')
+ $('#status').textContent=dirty?'सेव नहीं हुआ · इंटरनेट कनेक्शन जाँचें':n+' / 32 दर्ज · '+(n?'आपके खाते में सहेजा गया':'आपके खाते में स्वतः सेव होगा')
  $('#done').value=n
 }
 function track(input,id){
